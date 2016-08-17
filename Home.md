@@ -1,1 +1,1 @@
-Welcome to the cs1730.github.io wiki!
+Welcome to the CSCI 1730 wiki!
